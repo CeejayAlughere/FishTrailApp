@@ -4,8 +4,6 @@
 
 FishTrail is a native Android fishing logbook for anglers who want to remember what they caught, which bait worked and where to cast again. Log a catch at the water, keep it on the device and revisit the spot on Google Maps.
 
-**Kotlin · Jetpack Compose · Room · Firebase · Google Maps**
-
 ## A catch at Hartbeespoort
 
 A 1.7 kg bass caught on a worm becomes the angler’s largest catch. Tap its map pin to see the measurements, or open the logbook to find the bait, notes and cloud sync status.
